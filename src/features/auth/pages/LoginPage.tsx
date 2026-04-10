@@ -88,12 +88,12 @@ const LoginPage = () => {
           </button>
         </form>
         <p className="mt-4 text-sm text-center text-gray-600">
-          You dont have account
+          You don't have account?{' '}
           <Link
             to="/register"
             className="text-black font-medium hover:underline"
           >
-            Regidter
+            Register
           </Link>
         </p>
       </div>
